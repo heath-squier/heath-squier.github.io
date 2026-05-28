@@ -412,7 +412,7 @@ h3 {
   width: min(100% - var(--gutter) * 2, var(--max));
   margin: 0 auto 74px;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   border: 1px solid var(--line-dark);
   background: var(--paper);
 }
@@ -429,7 +429,7 @@ h3 {
 
 .proof-value {
   color: var(--ink);
-  font-size: 3.1rem;
+  font-size: clamp(2.15rem, 2.7vw, 3.1rem);
   font-weight: 950;
   line-height: 1;
 }
@@ -669,6 +669,10 @@ h3 {
   gap: 9px;
   margin-top: 28px;
   max-width: 720px;
+}
+
+.agent-proof-block {
+  margin-top: 54px;
 }
 
 .case-stack {
